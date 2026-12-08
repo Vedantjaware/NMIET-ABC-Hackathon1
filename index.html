@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NMIET Campus Connect</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Sidebar"></aside>
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+
+    <div class="content-wrap">
+      <header id="topbar" class="topbar"></header>
+      <main id="mainView" class="main-container" aria-live="polite"></main>
+      <footer class="app-footer">
+        NMIET Campus Connect · Campus Issue &amp; Lost &amp; Found Portal
+      </footer>
+    </div>
+  </div>
+
+  <nav id="bottomNav" class="bottom-nav" aria-label="Mobile Bottom Navigation"></nav>
+  <div id="modalRoot"></div>
+
+  <script defer src="config.js"></script>
+  <script defer src="intel.js"></script>
+  <script defer src="store.js"></script>
+  <script defer src="ui.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
